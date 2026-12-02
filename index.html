@@ -1,0 +1,1041 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国内精品精品狼_国产精品狼人杀综艺_精品狼视频品牌</title>
+<meta name="description" content="国内精品精品狼是专注狼人杀与推理综艺的视频品牌，提供精品狼人杀赛事直播回放、推理综艺节目单、玩家档案与规则解析，适合狼人杀爱好者与推理综艺观众长期追看。">
+<meta name="keywords" content="狼人杀综艺,推理竞技赛事,狼人杀规则解析,剧本杀节目,玩家档案">
+<style>
+:root{
+  --ink:#12151c;
+  --ink-2:#2a3242;
+  --muted:#65708a;
+  --line:#e2e6ef;
+  --bg:#f5f6fa;
+  --panel:#ffffff;
+  --brand:#c8102e;
+  --brand-2:#8f0b20;
+  --gold:#c99a3c;
+  --gold-soft:#f6edda;
+  --deep:#0e1420;
+  --deep-2:#1a2233;
+  --radius:14px;
+  --radius-s:9px;
+  --shadow:0 2px 10px rgba(18,21,28,.06);
+  --shadow-l:0 12px 34px rgba(18,21,28,.14);
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --stick:104px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:var(--font);color:var(--ink);background:var(--bg);
+  line-height:1.72;-webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:800}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:20px}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1320px,100% - 40px);margin:0 auto}
+section,article,div[id]{scroll-margin-top:var(--stick)}
+
+/* ---------- 公告条 + 页头 ---------- */
+.stick-bar{position:sticky;top:0;z-index:80}
+.notice{
+  background:linear-gradient(90deg,var(--deep),#243049 60%,var(--brand-2));
+  color:#f2f4f9;font-size:13px;letter-spacing:.2px;
+}
+.notice .wrap{display:flex;align-items:center;gap:12px;min-height:36px;padding:5px 0;flex-wrap:wrap}
+.notice .dot{width:7px;height:7px;border-radius:50%;background:#ffd479;flex:0 0 auto;box-shadow:0 0 0 4px rgba(255,212,121,.18)}
+.notice b{color:#ffd479;font-weight:700}
+.notice .n-links{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap}
+.notice .n-links a{opacity:.85;border-bottom:1px solid rgba(255,255,255,.35)}
+.notice .n-links a:hover{opacity:1;border-color:#ffd479;color:#ffd479}
+
+header.site{
+  background:rgba(255,255,255,.96);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);box-shadow:0 1px 0 rgba(18,21,28,.03);
+}
+.head-in{display:flex;align-items:center;gap:20px;min-height:68px;padding:8px 0}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.brand-mark{width:40px;height:40px;flex:0 0 auto}
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-text .bt-main{font-size:19px;font-weight:900;letter-spacing:.5px}
+.brand-text .bt-sub{font-size:10.5px;color:var(--muted);letter-spacing:1.6px}
+nav.main{display:flex;gap:2px;flex-wrap:wrap;margin-left:6px}
+nav.main a{
+  font-size:14px;font-weight:600;color:var(--ink-2);padding:7px 11px;border-radius:8px;
+  transition:background .15s,color .15s;white-space:nowrap;
+}
+nav.main a:hover{background:#f0f2f7;color:var(--brand)}
+.head-tools{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search{display:flex;align-items:center;background:#f2f4f9;border:1px solid var(--line);border-radius:999px;padding:4px 6px 4px 14px}
+.search input{
+  border:0;background:transparent;font-size:13.5px;width:150px;color:var(--ink);
+  font-family:inherit;padding:4px 0;
+}
+.search input:focus{outline:none}
+.search button{
+  border:0;background:var(--brand);color:#fff;font-size:13px;font-weight:700;
+  padding:6px 14px;border-radius:999px;cursor:pointer;
+}
+.search button:hover{background:var(--brand-2)}
+.btn-ghost{
+  font-size:13.5px;font-weight:700;padding:8px 16px;border-radius:999px;
+  border:1px solid var(--brand);color:var(--brand);background:#fff;cursor:pointer;
+}
+.btn-ghost:hover{background:var(--brand);color:#fff}
+.menu-toggle{display:none;border:1px solid var(--line);background:#fff;border-radius:8px;padding:7px 10px;font-size:13px;font-weight:700;cursor:pointer}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#eef1f7;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(200,16,46,.42),transparent 62%),
+    radial-gradient(700px 380px at 8% 110%,rgba(201,154,60,.22),transparent 60%),
+    linear-gradient(160deg,#0b1018,#161e2e 55%,#0d1420);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:56px 56px;mask-image:linear-gradient(180deg,rgba(0,0,0,.75),transparent 88%);
+}
+.hero-in{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:44px;padding:52px 0 56px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:2px;color:#ffd479;font-weight:700;margin-bottom:16px}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--gold)}
+h1{font-size:clamp(30px,4.2vw,52px);letter-spacing:2px;color:#fff;margin-bottom:16px}
+h1 em{font-style:normal;color:#ffd479}
+.hero-lead{font-size:15.5px;color:#c3cbdb;max-width:600px;margin-bottom:22px}
+.hero-tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.hero-tags span{
+  font-size:12.5px;padding:5px 12px;border-radius:999px;color:#e7ecf6;
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.cta-main{background:var(--brand);color:#fff;font-weight:800;font-size:15px;padding:13px 28px;border-radius:999px;box-shadow:0 10px 24px rgba(200,16,46,.35)}
+.cta-main:hover{background:#e0122f}
+.cta-sub{border:1px solid rgba(255,255,255,.35);color:#fff;font-weight:700;font-size:15px;padding:13px 26px;border-radius:999px}
+.cta-sub:hover{background:rgba(255,255,255,.12)}
+.hero-stats{display:flex;gap:26px;margin-top:30px;flex-wrap:wrap}
+.hero-stats div{font-size:12.5px;color:#93a0b8}
+.hero-stats b{display:block;font-size:22px;color:#fff;font-weight:900;letter-spacing:.5px}
+.hero-visual{position:relative;display:flex;justify-content:center}
+.hero-visual svg{width:100%;max-width:430px;height:auto;filter:drop-shadow(0 18px 40px rgba(0,0,0,.45))}
+
+/* ---------- 主体三栏 ---------- */
+.layout{display:grid;grid-template-columns:180px minmax(0,1fr) 250px;gap:26px;padding:34px 0 10px;align-items:start}
+aside.left,aside.right{position:sticky;top:var(--stick);align-self:start}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.panel-h{font-size:13px;font-weight:800;letter-spacing:1px;color:var(--muted);padding:14px 16px 10px;border-bottom:1px solid var(--line)}
+.ch-list{list-style:none;margin:0;padding:8px}
+.ch-list a{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13.5px;font-weight:600;color:var(--ink-2);padding:8px 10px;border-radius:8px}
+.ch-list a:hover{background:#f4f6fa;color:var(--brand)}
+.ch-list a .cnt{font-size:11px;color:var(--muted);font-weight:600}
+.ch-list a.on{background:var(--gold-soft);color:var(--brand-2)}
+
+.rail-list{list-style:none;margin:0;padding:10px 14px 14px}
+.rail-list li{padding:9px 0;border-bottom:1px dashed var(--line);font-size:13px}
+.rail-list li:last-child{border-bottom:0}
+.rail-list .rk{display:inline-block;width:20px;height:20px;line-height:20px;text-align:center;border-radius:5px;background:#eef1f7;color:var(--muted);font-size:11.5px;font-weight:800;margin-right:8px}
+.rail-list li:nth-child(1) .rk{background:var(--brand);color:#fff}
+.rail-list li:nth-child(2) .rk{background:#d8632a;color:#fff}
+.rail-list li:nth-child(3) .rk{background:var(--gold);color:#fff}
+.rail-list a{font-weight:600;color:var(--ink-2)}
+.rail-list a:hover{color:var(--brand)}
+.rail-list .meta{display:block;font-size:11.5px;color:var(--muted);margin-top:2px}
+.rail-note{font-size:12px;color:var(--muted);padding:0 14px 14px;line-height:1.6}
+
+main{min-width:0}
+.block{margin-bottom:30px}
+.block-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:16px;flex-wrap:wrap}
+.block-head h2{font-size:22px;letter-spacing:.6px}
+.block-head h2 small{display:block;font-size:12px;font-weight:600;color:var(--muted);letter-spacing:1.4px;margin-top:4px}
+.more-link{font-size:13px;font-weight:700;color:var(--brand);border-bottom:1px solid rgba(200,16,46,.3);padding-bottom:1px}
+.more-link:hover{border-color:var(--brand)}
+
+.overview{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow)}
+.overview p{font-size:14.5px;color:var(--ink-2)}
+.overview .lead-strong{font-size:15px;color:var(--ink)}
+.keychips{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.keychips span{font-size:12px;font-weight:700;color:var(--brand-2);background:var(--gold-soft);border-radius:999px;padding:4px 12px}
+
+/* 卡片 */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-l)}
+.card-cover{position:relative;aspect-ratio:4/3;overflow:hidden;background:#e9edf4}
+.card-cover img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;top:10px;left:10px;font-size:11px;font-weight:800;letter-spacing:.5px;color:#fff;background:rgba(18,21,28,.78);padding:3px 9px;border-radius:6px;backdrop-filter:blur(3px)}
+.badge.hot{background:var(--brand)}
+.card-body{padding:14px 15px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:15.5px;line-height:1.45}
+.card-body h3 a:hover{color:var(--brand)}
+.card-desc{font-size:12.8px;color:var(--muted);line-height:1.65;margin:0}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.tags span{font-size:11px;font-weight:600;color:var(--ink-2);background:#f1f3f8;border-radius:5px;padding:2px 8px}
+.card-foot{display:flex;align-items:center;justify-content:space-between;font-size:11.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:9px;margin-top:2px}
+.score{color:var(--gold);font-weight:900;font-size:13px}
+
+/* 更新流 */
+.updates{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.upd{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:14px;align-items:center;padding:13px 18px;border-bottom:1px solid var(--line);font-size:13.5px}
+.upd:last-child{border-bottom:0}
+.upd:hover{background:#fafbfd}
+.upd .t{font-size:11.5px;font-weight:800;color:var(--brand);background:#fdeef1;border-radius:5px;text-align:center;padding:3px 0}
+.upd .nm{font-weight:700}
+.upd .sm{display:block;font-size:12.3px;color:var(--muted);font-weight:400;margin-top:1px}
+.upd .ago{font-size:11.5px;color:var(--muted);white-space:nowrap}
+
+/* 分类 */
+.cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);padding:14px 15px;box-shadow:var(--shadow);transition:.16s}
+.cat:hover{border-color:var(--brand);transform:translateY(-2px)}
+.cat h3{font-size:14.5px;margin-bottom:4px}
+.cat p{font-size:12px;color:var(--muted);margin:0;line-height:1.55}
+.cat .n{font-size:11px;font-weight:800;color:var(--gold);letter-spacing:.5px}
+
+/* 深度解析 */
+.article{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:28px 30px;box-shadow:var(--shadow)}
+.article h2{font-size:23px;margin-bottom:14px}
+.article h3{font-size:17px;margin:24px 0 8px;padding-left:12px;border-left:4px solid var(--brand)}
+.article p{font-size:14.5px;color:var(--ink-2)}
+.article ul li{margin-bottom:6px;font-size:14px;color:var(--ink-2)}
+.quote{border-left:4px solid var(--gold);background:var(--gold-soft);padding:14px 18px;border-radius:0 var(--radius-s) var(--radius-s) 0;font-size:14px;color:#5c451a;margin:14px 0}
+
+/* 体验路径 */
+.paths{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:p}
+.path{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px 16px;box-shadow:var(--shadow);position:relative}
+.path::before{counter-increment:p;content:"0" counter(p);position:absolute;top:12px;right:14px;font-size:26px;font-weight:900;color:#eef1f7}
+.path h3{font-size:14.5px;margin-bottom:6px}
+.path p{font-size:12.8px;color:var(--muted);margin:0;line-height:1.65}
+
+/* FAQ */
+.faq{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+details{border-bottom:1px solid var(--line)}
+details:last-child{border-bottom:0}
+summary{cursor:pointer;padding:15px 20px;font-size:14.5px;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:18px;font-weight:800;color:var(--brand);flex:0 0 auto}
+details[open] summary::after{content:"−"}
+details[open] summary{background:#fafbfd;color:var(--brand-2)}
+.faq-a{padding:0 20px 16px;font-size:13.6px;color:var(--muted);line-height:1.75}
+.faq-a strong{color:var(--ink)}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.cmt{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);padding:14px 16px;box-shadow:var(--shadow)}
+.cmt-h{display:flex;align-items:center;gap:9px;margin-bottom:7px}
+.av{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;color:#fff;flex:0 0 auto}
+.cmt-h b{font-size:13px}
+.cmt-h .lv{font-size:10.5px;color:var(--gold);font-weight:800;background:var(--gold-soft);padding:1px 7px;border-radius:999px}
+.cmt p{font-size:13px;color:var(--ink-2);margin:0;line-height:1.65}
+.cmt .on{color:var(--brand);font-weight:700}
+
+/* 资讯 */
+.news{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.news-item{display:flex;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow)}
+.news-item img{width:132px;height:96px;object-fit:cover;border-radius:var(--radius-s);flex:0 0 auto}
+.news-item h3{font-size:14.5px;margin-bottom:5px;line-height:1.5}
+.news-item h3 a:hover{color:var(--brand)}
+.news-item p{font-size:12.5px;color:var(--muted);margin:0 0 6px;line-height:1.6}
+.news-item time{font-size:11.5px;color:var(--gold);font-weight:800;letter-spacing:.5px}
+
+/* 榜单 */
+.rank-board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.rank-col{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.rank-col .panel-h{background:#fafbfd}
+.rank-col ol{list-style:none;margin:0;padding:6px 14px 14px;counter-reset:r}
+.rank-col li{counter-increment:r;display:flex;gap:10px;align-items:baseline;padding:9px 0;border-bottom:1px dashed var(--line);font-size:13.5px}
+.rank-col li:last-child{border-bottom:0}
+.rank-col li::before{content:counter(r);flex:0 0 20px;height:20px;line-height:20px;text-align:center;border-radius:5px;background:#eef1f7;color:var(--muted);font-size:11.5px;font-weight:800;align-self:center}
+.rank-col li:nth-child(1)::before{background:var(--brand);color:#fff}
+.rank-col li:nth-child(2)::before{background:#d8632a;color:#fff}
+.rank-col li:nth-child(3)::before{background:var(--gold);color:#fff}
+.rank-col li b{font-weight:700}
+.rank-col li span{margin-left:auto;font-size:11.5px;color:var(--muted);white-space:nowrap}
+
+/* 相关推荐 标签索引 */
+.rel{display:flex;flex-wrap:wrap;gap:10px}
+.rel a{font-size:13px;font-weight:600;color:var(--ink-2);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:7px 15px;box-shadow:var(--shadow)}
+.rel a:hover{border-color:var(--brand);color:var(--brand);background:#fff}
+.rel a small{color:var(--muted);font-weight:600;margin-left:5px}
+
+/* 证言 */
+.voices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.voice{background:linear-gradient(160deg,#fff,#f7f8fc);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.voice p{font-size:13.5px;color:var(--ink-2);font-style:italic}
+.voice .who{display:flex;align-items:center;gap:9px;margin-top:10px;font-size:12.5px}
+.voice .who b{font-weight:800}
+.voice .who span{color:var(--muted)}
+
+.search-empty{display:none;background:#fff5f6;border:1px solid #f6ccd4;color:var(--brand-2);border-radius:var(--radius-s);padding:14px 18px;font-size:13.5px;font-weight:600;margin-bottom:16px}
+.search-empty.show{display:block}
+.hit{outline:2px solid var(--gold);outline-offset:2px}
+
+/* ---------- 页尾 ---------- */
+footer.site{background:var(--deep);color:#aeb8cb;margin-top:40px;padding:44px 0 26px;font-size:13px}
+.foot-top{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:30px;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.1)}
+.foot-brand .brand-text .bt-main{color:#fff}
+.foot-brand .brand-text .bt-sub{color:#7d8aa3}
+.foot-brand p{font-size:12.8px;line-height:1.75;color:#8d99b0;margin:14px 0 0;max-width:320px}
+.foot-col h4{font-size:13px;color:#fff;letter-spacing:1.2px;margin-bottom:12px}
+.foot-col ul{list-style:none;margin:0;padding:0}
+.foot-col li{margin-bottom:8px}
+.foot-col a{font-size:12.8px;color:#98a4bb}
+.foot-col a:hover{color:#ffd479}
+.foot-bottom{padding-top:20px;display:flex;flex-direction:column;gap:8px;font-size:12px;color:#78859c;line-height:1.8}
+.foot-bottom b{color:#a9b4c8;font-weight:700}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1120px){
+  .layout{grid-template-columns:170px minmax(0,1fr);}
+  aside.right{position:static;grid-column:1 / -1;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:1024px){
+  :root{--stick:100px}
+  .hero-in{grid-template-columns:1fr;gap:28px;padding:40px 0 44px}
+  .hero-visual{order:2}
+  .hero-visual svg{max-width:340px}
+  nav.main{display:none}
+  nav.main.open{display:flex;position:absolute;left:20px;right:20px;top:100%;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-l);padding:10px;z-index:90}
+  .menu-toggle{display:inline-block}
+  .head-tools .search input{width:120px}
+  .cats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .paths{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .comments{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .news{grid-template-columns:1fr}
+  .voices{grid-template-columns:1fr}
+  .layout{grid-template-columns:minmax(0,1fr);gap:22px}
+  aside.left{position:static}
+  aside.right{grid-template-columns:1fr}
+  .ch-list{display:flex;flex-wrap:wrap;gap:4px}
+  .ch-list li{flex:0 1 auto}
+  .ch-list a{background:#f4f6fa;font-size:13px}
+  .rank-board{grid-template-columns:1fr}
+  .foot-top{grid-template-columns:1fr 1fr}
+}
+@media (max-width:740px){
+  :root{--stick:96px}
+  .wrap{width:calc(100% - 28px)}
+  .head-in{flex-wrap:wrap;gap:10px;min-height:auto;padding:10px 0}
+  .head-tools{margin-left:auto;width:100%;order:3}
+  .search{flex:1}
+  .search input{width:100%}
+  .btn-ghost{display:none}
+  .hero-in{padding:32px 0 38px}
+  .hero-stats{gap:18px}
+  .cards{grid-template-columns:1fr}
+  .cats{grid-template-columns:1fr}
+  .paths{grid-template-columns:1fr}
+  .comments{grid-template-columns:1fr}
+  .upd{grid-template-columns:78px minmax(0,1fr);row-gap:2px}
+  .upd .ago{grid-column:2;justify-self:start;font-size:11px}
+  .article{padding:20px 18px}
+  .overview{padding:18px}
+  .news-item{flex-direction:column}
+  .news-item img{width:100%;height:150px}
+  .foot-top{grid-template-columns:1fr;gap:22px}
+  .notice .n-links{margin-left:0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="stick-bar">
+  <div class="notice">
+    <div class="wrap">
+      <span class="dot" aria-hidden="true"></span>
+      <span>本周更新：<b>《雾港十二夜》第 8 集复盘</b>上线，新增 3 份玩家档案与「守夜人」板子规则图解</span>
+      <span class="n-links">
+        <a href="#updates">更新流</a>
+        <a href="#rank">本周榜单</a>
+        <a href="#faq">新手指引</a>
+      </span>
+    </div>
+  </div>
+  <header class="site">
+    <div class="wrap head-in">
+      <a class="brand" href="#top" aria-label="国内精品精品狼 首页">
+        <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-label="狼头剪影标志">
+          <defs>
+            <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#c8102e"/>
+              <stop offset="1" stop-color="#7d0a1c"/>
+            </linearGradient>
+          </defs>
+          <rect width="48" height="48" rx="11" fill="url(#lg)"/>
+          <path d="M11 15l7 3 6-4 6 4 7-3-2.4 9.6c0 7-5.2 12.4-10.6 12.4S10.4 31.6 10.4 24.6L11 15z" fill="#fff" opacity=".95"/>
+          <circle cx="19" cy="24" r="2" fill="#c8102e"/>
+          <circle cx="29" cy="24" r="2" fill="#c8102e"/>
+          <path d="M21 30h6l-3 3z" fill="#c8102e"/>
+          <path d="M24 6l1.6 6h-3.2z" fill="#ffd479"/>
+        </svg>
+        <span class="brand-text">
+          <span class="bt-main">国内精品精品狼</span>
+          <span class="bt-sub">WEREWOLF · 推理综艺视频品牌</span>
+        </span>
+      </a>
+      <nav class="main" id="mainnav" aria-label="主题导航">
+        <a href="#overview">领域概览</a>
+        <a href="#picks">精选节目</a>
+        <a href="#updates">更新动态</a>
+        <a href="#cats">分类入口</a>
+        <a href="#article">深度解析</a>
+        <a href="#guide">体验路径</a>
+        <a href="#faq">常见问答</a>
+        <a href="#comments">玩家评论</a>
+        <a href="#news">相关资讯</a>
+        <a href="#rank">热门榜单</a>
+      </nav>
+      <div class="head-tools">
+        <div class="search">
+          <input id="q" type="search" placeholder="搜节目 / 玩家 / 板子" aria-label="站内搜索">
+          <button id="qbtn" type="button">搜索</button>
+        </div>
+        <button class="btn-ghost" type="button" onclick="document.getElementById('picks').scrollIntoView()">节目单</button>
+        <button class="menu-toggle" type="button" id="mtoggle" aria-expanded="false" aria-controls="mainnav">菜单</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<section class="hero" id="top">
+  <div class="wrap hero-in">
+    <div>
+      <span class="eyebrow">狼人杀 · 推理竞技 · 综艺档案</span>
+      <h1>国内精品精品狼</h1>
+      <p class="hero-lead">
+        一个把狼人杀直播、推理综艺和玩家档案放在同一条线上的视频品牌。这里有整季赛事的完整回放、每期板子规则的逐条拆解，也有每位选手的发言风格记录，适合想认真看推理、也想认真学发言的人。
+      </p>
+      <div class="hero-tags">
+        <span>狼人杀综艺</span>
+        <span>推理竞技赛事</span>
+        <span>板子规则图解</span>
+        <span>玩家档案</span>
+        <span>复盘解说</span>
+      </div>
+      <div class="hero-cta">
+        <a class="cta-main" href="#picks">进入本周节目单</a>
+        <a class="cta-sub" href="#guide">第一次看从哪开始</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>286</b>期完整回放</div>
+        <div><b>42</b>套板子图解</div>
+        <div><b>173</b>份玩家档案</div>
+        <div><b>每周三/六</b>直播更新</div>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <svg viewBox="0 0 420 360" role="presentation">
+        <defs>
+          <linearGradient id="moon" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ffe9b8"/>
+            <stop offset="1" stop-color="#c99a3c"/>
+          </linearGradient>
+          <linearGradient id="cardg" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#243049"/>
+            <stop offset="1" stop-color="#131a28"/>
+          </linearGradient>
+        </defs>
+        <circle cx="308" cy="86" r="54" fill="url(#moon)" opacity=".92"/>
+        <circle cx="288" cy="70" r="9" fill="#e5c67f" opacity=".5"/>
+        <circle cx="324" cy="104" r="13" fill="#e5c67f" opacity=".4"/>
+        <path d="M0 300c58-34 108-10 158-30s96-52 152-38 76 30 110 18v110H0z" fill="#0e1420" opacity=".85"/>
+        <g transform="translate(64 108)">
+          <rect x="0" y="0" width="130" height="184" rx="12" fill="url(#cardg)" stroke="rgba(255,212,121,.35)"/>
+          <path d="M65 26l30 16v40c0 30-18 48-30 56-12-8-30-26-30-56V42z" fill="none" stroke="#ffd479" stroke-width="3"/>
+          <circle cx="55" cy="62" r="4" fill="#ffd479"/>
+          <circle cx="75" cy="62" r="4" fill="#ffd479"/>
+          <path d="M57 80h16l-8 9z" fill="#ffd479"/>
+          <rect x="26" y="140" width="78" height="6" rx="3" fill="rgba(255,212,121,.5)"/>
+          <rect x="42" y="154" width="46" height="5" rx="2.5" fill="rgba(255,212,121,.28)"/>
+        </g>
+        <g transform="translate(196 150) rotate(7)">
+          <rect x="0" y="0" width="146" height="176" rx="12" fill="#1a2233" stroke="rgba(255,255,255,.14)"/>
+          <rect x="18" y="22" width="60" height="9" rx="4.5" fill="rgba(255,255,255,.3)"/>
+          <rect x="18" y="42" width="106" height="6" rx="3" fill="rgba(255,255,255,.16)"/>
+          <rect x="18" y="56" width="88" height="6" rx="3" fill="rgba(255,255,255,.16)"/>
+          <g fill="none" stroke="#c8102e" stroke-width="2.5">
+            <circle cx="40" cy="96" r="12"/>
+            <circle cx="76" cy="96" r="12"/>
+            <circle cx="112" cy="96" r="12"/>
+          </g>
+          <path d="M52 96h12M88 96h12" stroke="#c8102e" stroke-width="2.5"/>
+          <rect x="18" y="126" width="110" height="6" rx="3" fill="rgba(255,255,255,.14)"/>
+          <rect x="18" y="140" width="72" height="6" rx="3" fill="rgba(255,255,255,.14)"/>
+        </g>
+        <g opacity=".9">
+          <circle cx="70" cy="60" r="3" fill="#ffd479"/>
+          <circle cx="120" cy="36" r="2" fill="#fff"/>
+          <circle cx="240" cy="52" r="2.4" fill="#fff"/>
+          <circle cx="352" cy="190" r="2.2" fill="#ffd479"/>
+          <circle cx="34" cy="180" r="2" fill="#fff"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<div class="wrap layout">
+
+  <!-- 左频道索引 -->
+  <aside class="left" aria-label="频道索引">
+    <div class="panel">
+      <div class="panel-h">频道索引</div>
+      <ul class="ch-list">
+        <li><a href="#picks" class="on">狼人杀综艺<span class="cnt">64</span></a></li>
+        <li><a href="#updates">赛事直播回放<span class="cnt">38</span></a></li>
+        <li><a href="#article">板子规则解析<span class="cnt">42</span></a></li>
+        <li><a href="#rank">玩家档案<span class="cnt">173</span></a></li>
+        <li><a href="#news">复盘解说<span class="cnt">57</span></a></li>
+        <li><a href="#cats">剧本杀节目<span class="cnt">26</span></a></li>
+        <li><a href="#comments">新人教学<span class="cnt">31</span></a></li>
+        <li><a href="#guide">发言技巧<span class="cnt">19</span></a></li>
+        <li><a href="#faq">规则问答<span class="cnt">48</span></a></li>
+        <li><a href="#rel">延伸专题<span class="cnt">12</span></a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <!-- 主内容 -->
+  <main>
+
+    <section class="block" id="overview">
+      <div class="block-head">
+        <h2>主题领域概览<small>WHAT WE COVER</small></h2>
+      </div>
+      <div class="overview">
+        <p class="lead-strong">狼人杀在国内已经长成一条完整的内容链：线上板子局、线下桌游吧、综艺化的推理竞技节目，以及大量以「发言」为核心的二创解说。国内精品精品狼围绕这条链条组织内容，把赛事、节目和玩家放在同一套档案体系里。</p>
+        <p>从内容方向看，大致可以分成四类。第一类是<b>标准板子局</b>，比如 12 人预女猎白、守卫局、白狼王守卫局，节奏快、信息密度高，适合反复看发言细节。第二类是<b>综艺化推理节目</b>，把狼人杀和剧本杀、密室结合，加入剧情包装和淘汰机制，观感更接近真人秀。第三类是<b>赛事直播回放</b>，包括城市联赛、高校赛和平台杯，能完整看到一支队伍在整季里的状态变化。第四类是<b>教学与解说</b>，把悍跳、倒钩、抗推、警徽流这些术语拆成可模仿的动作。</p>
+        <p>当前值得关注的具体内容有：《雾港十二夜》第二季进入中段，导演组把「白狼王自爆」做成了固定桥段；「霜城杯」城市联赛八强已经产生，赛制改成双败淘汰后对局质量明显提升；老牌选手「河岸」在直播里系统讲了一套「首夜验人优先级」的判断方法，被不少新人当作入门材料。国内精品精品狼会持续把这些内容归档，并补上板子图解和选手发言记录。</p>
+        <div class="keychips">
+          <span>预女猎白</span><span>白狼王守卫</span><span>警徽流</span><span>悍跳</span><span>倒钩</span><span>双败淘汰</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="picks">
+      <div class="block-head">
+        <h2>精选节目与回放<small>EDITOR'S PICKS</small></h2>
+        <a class="more-link" href="#updates">查看全部更新 →</a>
+      </div>
+      <div class="search-empty" id="empty">没有找到匹配的节目或玩家，换个关键词试试，比如「白狼王」「霜城杯」「雾港」。</div>
+      <div class="cards" id="cardgrid">
+
+        <article class="card" data-k="雾港十二夜 狼人杀综艺 白狼王 综艺">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/wugang12ye08/400/300" width="400" height="300" loading="lazy" alt="《雾港十二夜》第二季录制现场剧照">
+            <span class="badge hot">本周热播</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#updates">雾港十二夜 第二季</a></h3>
+            <p class="card-desc">把狼人杀放进港城悬疑剧情里的综艺，第二季改用双狼王板子，每期结尾有十分钟全员复盘，能看到选手怎么互相拆穿。</p>
+            <div class="tags"><span>综艺</span><span>白狼王</span><span>剧情推理</span></div>
+            <div class="card-foot"><span>更新至第 8 集 · 每周六</span><span class="score">9.1</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-k="霜城杯 城市联赛 赛事 直播回放">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/shuangchengbei2026/400/300" width="400" height="300" loading="lazy" alt="霜城杯城市联赛八强赛现场">
+            <span class="badge">赛事回放</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#rank">霜城杯 城市联赛八强</a></h3>
+            <p class="card-desc">今年改成双败淘汰，八强里有三支高校队伍。回放保留了完整警上发言和投票记录，适合研究队伍之间的节奏差。</p>
+            <div class="tags"><span>赛事</span><span>双败淘汰</span><span>高校队</span></div>
+            <div class="card-foot"><span>共 14 场 · 已完结</span><span class="score">8.8</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-k="守夜人 板子 规则 守卫局">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/shouyeren-banzi/400/300" width="400" height="300" loading="lazy" alt="守夜人板子规则图解示意封面">
+            <span class="badge">规则图解</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#article">守夜人板子规则图解</a></h3>
+            <p class="card-desc">12 人守卫局的完整流程：守卫与女巫的救守冲突、警徽流怎么留、狼刀落在守卫身上时的判定顺序，配逐夜图示。</p>
+            <div class="tags"><span>规则</span><span>守卫局</span><span>新手向</span></div>
+            <div class="card-foot"><span>图文 12 节 · 常读</span><span class="score">9.4</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-k="河岸 玩家档案 首夜验人 发言">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/hean-player-file/400/300" width="400" height="300" loading="lazy" alt="选手河岸的比赛发言特写">
+            <span class="badge">玩家档案</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#rank">河岸 · 首夜验人优先级</a></h3>
+            <p class="card-desc">打了七年预女猎白的老选手，习惯用第一晚验人建立发言锚点。档案里整理了他近 30 场的首夜选择和对应胜率。</p>
+            <div class="tags"><span>玩家档案</span><span>预言家</span><span>发言技巧</span></div>
+            <div class="card-foot"><span>档案更新于 11 月</span><span class="score">9.0</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-k="深夜板子局 直播 悍跳 倒钩">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/shenye-banzi-live/400/300" width="400" height="300" loading="lazy" alt="深夜板子局直播间多机位画面">
+            <span class="badge hot">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#updates">深夜板子局 · 第 112 期</a></h3>
+            <p class="card-desc">固定四人主持加八位路人局的直播节目，主打高压悍跳和倒钩表演。每期会挑一局做慢放解说，标注关键发言节点。</p>
+            <div class="tags"><span>直播</span><span>悍跳</span><span>倒钩</span></div>
+            <div class="card-foot"><span>周三 / 周六 21:00</span><span class="score">8.6</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-k="剧本杀 长夜书 推理节目">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/changyeshu-jubensha/400/300" width="400" height="300" loading="lazy" alt="剧本杀节目《长夜书》场景布置">
+            <span class="badge">剧本杀</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#cats">长夜书 · 六人本实录</a></h3>
+            <p class="card-desc">偏硬核的六人推理本，把狼人杀的阵营对抗换成线索链推理。节目保留了玩家搜证全过程，能看清线索卡怎么被误读。</p>
+            <div class="tags"><span>剧本杀</span><span>硬核推理</span><span>六人本</span></div>
+            <div class="card-foot"><span>全 6 期 · 已完结</span><span class="score">8.4</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-k="新人第一课 教学 术语 警徽流">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/xinren-diyike/400/300" width="400" height="300" loading="lazy" alt="新人第一课教学视频封面">
+            <span class="badge">教学</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#guide">新人第一课 · 术语与流程</a></h3>
+            <p class="card-desc">从发牌到天亮一共几步、警徽流为什么要留、被抗推时怎么自证。每节五分钟，配一局简化版对局演示。</p>
+            <div class="tags"><span>教学</span><span>术语</span><span>警徽流</span></div>
+            <div class="card-foot"><span>共 9 节 · 入门</span><span class="score">9.2</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-k="白狼王 自爆 板子 高阶">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/bailangwang-zibao/400/300" width="400" height="300" loading="lazy" alt="白狼王自爆局对局截图">
+            <span class="badge">进阶</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#article">白狼王自爆的三种时机</a></h3>
+            <p class="card-desc">白狼王什么时候该自爆带走预言家、什么时候要留着当威慑。用六局真实对局对照，标出收益差最大的那一步。</p>
+            <div class="tags"><span>白狼王</span><span>自爆</span><span>进阶</span></div>
+            <div class="card-foot"><span>专题 · 6 局对照</span><span class="score">8.9</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-k="青石巷 线下桌游吧 城市 纪录">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/qingshixiang-bar/400/300" width="400" height="300" loading="lazy" alt="青石巷桌游吧夜晚局内景">
+            <span class="badge">纪录</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#news">青石巷 · 一间桌游吧的七年</a></h3>
+            <p class="card-desc">拍一间开了七年的线下狼人杀吧，记录常客怎么从新人变成带队的人。第三集讲的是「周末新手场」怎么被设计出来。</p>
+            <div class="tags"><span>纪录</span><span>线下桌游吧</span><span>城市</span></div>
+            <div class="card-foot"><span>全 4 集 · 已完结</span><span class="score">8.7</span></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="block" id="updates">
+      <div class="block-head">
+        <h2>最新更新与直播动态<small>LATEST</small></h2>
+        <a class="more-link" href="#news">更多资讯 →</a>
+      </div>
+      <div class="updates">
+        <a class="upd" href="#picks"><span class="t">新集数</span><span><span class="nm">雾港十二夜 第二季 第 8 集</span><span class="sm">白狼王夜袭后全员复盘已上线，附投票记录表</span></span><span class="ago">2 小时前</span></a>
+        <a class="upd" href="#rank"><span class="t">榜单</span><span><span class="nm">霜城杯八强战力榜更新</span><span class="sm">「青石巷战队」连胜升至第 2，胜率 71%</span></span><span class="ago">5 小时前</span></a>
+        <a class="upd" href="#article"><span class="t">图解</span><span><span class="nm">守夜人板子夜间顺序图</span><span class="sm">补充了守卫与女巫同时操作的判定说明</span></span><span class="ago">昨天</span></a>
+        <a class="upd" href="#picks"><span class="t">直播</span><span><span class="nm">深夜板子局 第 112 期</span><span class="sm">本期主题「高压悍跳」，四位主持全部上场</span></span><span class="ago">周三 21:00</span></a>
+        <a class="upd" href="#rank"><span class="t">档案</span><span><span class="nm">玩家档案新增 3 位</span><span class="sm">河岸、鹿鸣、阿庚的发言风格与常用板子已录入</span></span><span class="ago">2 天前</span></a>
+        <a class="upd" href="#cats"><span class="t">节目</span><span><span class="nm">长夜书 · 六人本实录 第 6 期</span><span class="sm">完结篇，线索链误读复盘完整版</span></span><span class="ago">3 天前</span></a>
+        <a class="upd" href="#news"><span class="t">赛制</span><span><span class="nm">霜城杯下季改为四强循环</span><span class="sm">组委会公告：双败淘汰保留，决赛加设加时局</span></span><span class="ago">4 天前</span></a>
+        <a class="upd" href="#guide"><span class="t">教学</span><span><span class="nm">新人第一课 第 9 节</span><span class="sm">「被抗推时怎么自证」更新，附三局演示</span></span><span class="ago">5 天前</span></a>
+        <a class="upd" href="#article"><span class="t">专题</span><span><span class="nm">白狼王自爆三种时机</span><span class="sm">新增第 6 局对照，收益差标注更细</span></span><span class="ago">6 天前</span></a>
+        <a class="upd" href="#picks"><span class="t">纪录</span><span><span class="nm">青石巷 第 4 集</span><span class="sm">周末新手场的设计思路，含报名流程</span></span><span class="ago">1 周前</span></a>
+      </div>
+    </section>
+
+    <section class="block" id="cats">
+      <div class="block-head">
+        <h2>分类入口<small>CATEGORIES</small></h2>
+      </div>
+      <div class="cats">
+        <a class="cat" href="#picks"><span class="n">64 期</span><h3>狼人杀综艺</h3><p>剧情化包装的整季节目，含板子说明与复盘</p></a>
+        <a class="cat" href="#updates"><span class="n">38 场</span><h3>赛事直播回放</h3><p>城市联赛、高校赛、平台杯完整对局</p></a>
+        <a class="cat" href="#article"><span class="n">42 套</span><h3>板子规则解析</h3><p>预女猎白、守卫局、白狼王守卫逐夜图解</p></a>
+        <a class="cat" href="#rank"><span class="n">173 份</span><h3>玩家档案</h3><p>选手风格、常用板子、首夜选择与胜率</p></a>
+        <a class="cat" href="#news"><span class="n">57 条</span><h3>复盘解说</h3><p>关键回合慢放，标注发言与投票节点</p></a>
+        <a class="cat" href="#picks"><span class="n">26 期</span><h3>剧本杀节目</h3><p>六人本、硬核本的搜证与线索链实录</p></a>
+        <a class="cat" href="#guide"><span class="n">31 节</span><h3>新人教学</h3><p>从发牌流程到警徽流，五分钟一节</p></a>
+        <a class="cat" href="#faq"><span class="n">48 问</span><h3>规则问答</h3><p>救守冲突、自爆判定、平票处理等常见疑问</p></a>
+      </div>
+    </section>
+
+    <section class="block" id="article">
+      <div class="block-head">
+        <h2>深度解析：板子差异与判断维度<small>IN-DEPTH</small></h2>
+      </div>
+      <div class="article">
+        <p>国内精品精品狼的深度内容一直围绕一个问题展开：同一批玩家，换一套板子，胜负为什么会完全反过来。答案通常不在运气，而在信息结构。下面从板子差异、选手风格和观看判断三个角度拆开讲。</p>
+
+        <h3>一、预女猎白与守卫局：信息量差在哪</h3>
+        <p>预女猎白是 12 人局里最基础的一套，四个神职分别是预言家、女巫、猎人和白痴。它的特点是<b>信息回收快</b>：预言家每晚验人，女巫有解药和毒药，猎人出局能开枪。这三条线让好人在前两夜就能拼出较完整的身份图。</p>
+        <p>守卫局多了一个守卫，看似好人更强，实际难度反而上升。守卫的守护对象不能连续两晚相同，而女巫的解药和守卫的守护可能在同一晚撞车，形成「救守冲突」。如果守卫和女巫没有提前对齐，很容易出现「以为被救了其实没有」的误判。看守卫局时，值得重点盯的是<b>第一晚守卫的守护选择</b>和<b>女巫是否公开解药使用情况</b>。</p>
+
+        <h3>二、白狼王守卫局为什么更适合看综艺</h3>
+        <p>白狼王可以在白天自爆并带走一名玩家，这让对局在中期就出现剧烈反转。综艺节目偏爱这套板子，原因很直接：</p>
+        <ul>
+          <li>自爆时机是一个高光决策点，观众能立刻看到后果；</li>
+          <li>狼队多了一个主动技能，悍跳和倒钩的表演空间更大；</li>
+          <li>守卫的存在让夜间博弈有了第二条暗线，复盘时信息量足。</li>
+        </ul>
+        <p>《雾港十二夜》第二季把白狼王自爆做成了固定桥段，每期至少出现一次，观众会自然开始预测「这一局谁会被带走」。这种可预期的悬念，是纯赛事回放不容易做到的。</p>
+
+        <h3>三、判断一个选手值不值得追</h3>
+        <p>看玩家档案时，不要只看胜率。更有效的三个维度是：</p>
+        <ul>
+          <li><b>首夜选择的一致性</b>：预言家第一晚验谁，能不能长期保持同一套逻辑；</li>
+          <li><b>被抗推时的自证质量</b>：处于劣势时是硬顶还是给出可验证的信息；</li>
+          <li><b>跨板子适应度</b>：在预女猎白和守卫局里表现是否稳定。</li>
+        </ul>
+        <div class="quote">一个胜率 60% 但每局首夜选择都有清晰理由的选手，通常比胜率 70% 却依赖运气的选手更值得长期跟进。</div>
+
+        <h3>四、慢放解说该看什么</h3>
+        <p>复盘解说的价值在于把「一瞬间的判断」拆成可学习的步骤。看慢放时，优先关注三处：警上发言的第一句话、投票前的最后一次改票、以及夜间行动前的口头暗示。这三处往往决定了整局的走向，也是国内精品精品狼在剪辑时重点标注的位置。</p>
+      </div>
+    </section>
+
+    <section class="block" id="guide">
+      <div class="block-head">
+        <h2>体验路径：第一次看怎么排顺序<small>VIEWING PATH</small></h2>
+      </div>
+      <div class="paths">
+        <div class="path">
+          <h3>先看一局完整教学局</h3>
+          <p>从《新人第一课》第 1 节开始，把发牌、警长竞选、天亮公布死讯的流程走一遍，再进入正式对局。</p>
+        </div>
+        <div class="path">
+          <h3>选一套基础板子反复看</h3>
+          <p>预女猎白最适合入门，信息结构清楚。同一套板子连看三局，比换三套板子各看一局更容易建立判断。</p>
+        </div>
+        <div class="path">
+          <h3>挑一位选手跟三场</h3>
+          <p>在玩家档案里选一位风格明确的选手，连续看他的三场对局，观察首夜选择是否稳定，比看合集更有效。</p>
+        </div>
+        <div class="path">
+          <h3>最后进入综艺与赛事</h3>
+          <p>有了基础判断再看《雾港十二夜》和霜城杯，能看懂自爆时机和队伍节奏，观感会完全不同。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="faq">
+      <div class="block-head">
+        <h2>常见问答<small>FAQ</small></h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>狼人杀综艺一般多久更新一期？</summary>
+          <div class="faq-a">季播类节目通常是<b>每周一期</b>，比如《雾港十二夜》第二季固定在每周六上线，遇到赛事周会顺延一天。直播型节目如「深夜板子局」是每周三、周六两场，回放一般在次日整理完成。</div>
+        </details>
+        <details>
+          <summary>预女猎白和守卫局最大的区别是什么？</summary>
+          <div class="faq-a">核心差别是<b>守卫带来的救守冲突</b>。预女猎白只有女巫一条救人线，信息回收快；守卫局多了一个守护技能，但守护和解药可能撞车，好人需要额外沟通，误判概率更高，因此对发言质量要求也更高。</div>
+        </details>
+        <details>
+          <summary>第一次接触狼人杀，从哪个条目开始看比较好？</summary>
+          <div class="faq-a">建议先看《新人第一课》的流程篇，再看一局完整的预女猎白回放。不要一上来就看白狼王守卫局或综艺剪辑，信息跳得太快，容易把自爆和抗推混在一起。</div>
+        </details>
+        <details>
+          <summary>白狼王什么时候自爆收益最高？</summary>
+          <div class="faq-a">通常是在<b>预言家身份已经明确、且狼队需要切断信息链</b>的时候。如果自爆只能带走一个普通村民，收益往往不如留着当威慑。判断标准是对局中期的信息密度，而不是固定在第几夜。</div>
+        </details>
+        <details>
+          <summary>玩家档案里的胜率能直接说明水平吗？</summary>
+          <div class="faq-a">不能。胜率受队友、板子和对手强度影响很大。更有参考价值的是首夜选择的一致性、被抗推时的自证质量，以及跨板子的稳定表现。档案页会同时列出这几项，方便对照。</div>
+        </details>
+        <details>
+          <summary>霜城杯的双败淘汰和普通淘汰有什么区别？</summary>
+          <div class="faq-a">双败淘汰意味着队伍输一场不会立刻出局，而是进入败者组，再输一场才被淘汰。这种赛制让强队有调整空间，也更考验队伍在连续对局中的状态管理。霜城杯下季会在保留双败的基础上加设决赛加时局。</div>
+        </details>
+      </div>
+    </section>
+
+    <section class="block" id="comments">
+      <div class="block-head">
+        <h2>玩家评论<small>COMMUNITY</small></h2>
+      </div>
+      <div class="comments">
+        <div class="cmt"><div class="cmt-h"><span class="av" style="background:#c8102e">林</span><b>林间有雾</b><span class="lv">Lv.7</span></div><p>《雾港十二夜》第 8 集那个白狼王自爆太早了，感觉再等一轮能带走守卫，节目组剪得倒是很爽。</p></div>
+        <div class="cmt"><div class="cmt-h"><span class="av" style="background:#2a3242">阿</span><b>阿庚打狼</b><span class="lv">Lv.5</span></div><p>守夜人板子的图解终于把救守冲突讲清楚了，之前一直搞不懂守卫和女巫同时操作怎么判。</p></div>
+        <div class="cmt"><div class="cmt-h"><span class="av" style="background:#c99a3c">霜</span><b>霜城老观众</b><span class="lv">Lv.9</span></div><p>双败淘汰改得好，去年强队第一轮翻车就没了，今年能看到调整后的反打，质量明显高。</p></div>
+        <div class="cmt"><div class="cmt-h"><span class="av" style="background:#3b6ea5">河</span><b>河岸的粉</b><span class="lv">Lv.6</span></div><p>首夜验人优先级那套方法我照着练了两周，确实比乱验稳定，但对手强的时候还是会翻车。</p></div>
+        <div class="cmt"><div class="cmt-h"><span class="av" style="background:#5b8c5a">鹿</span><b>鹿鸣不鸣</b><span class="lv">Lv.4</span></div><p>新人第一课五分钟一节很适合通勤看，就是希望多补几局失败案例，光看成功局学不到东西。</p></div>
+        <div class="cmt"><div class="cmt-h"><span class="av" style="background:#8f0b20">夜</span><b>夜航船</b><span class="lv">Lv.8</span></div><p>深夜板子局第 112 期高压悍跳那段节奏太快，回放慢放才看明白谁在倒钩。</p></div>
+        <div class="cmt"><div class="cmt-h"><span class="av" style="background:#6b5b95">长</span><b>长夜书读者</b><span class="lv">Lv.3</span></div><p>剧本杀那档节目比想象中硬核，线索卡误读的复盘挺有意思，就是六人本节奏偏慢。</p></div>
+        <div class="cmt"><div class="cmt-h"><span class="av" style="background:#c8102e">白</span><b>白狼王信徒</b><span class="lv">Lv.7</span></div><p>三种自爆时机的对照做得不错，第 4 局那个收益差标注得很直观，建议再加胜负走势图。</p></div>
+        <div class="cmt"><div class="cmt-h"><span class="av" style="background:#2a3242">青</span><b>青石巷常客</b><span class="lv">Lv.5</span></div><p>纪录片的周末新手场那集很真实，我们这儿的桌游吧也是这么带新人的，看得会心一笑。</p></div>
+        <div class="cmt"><div class="cmt-h"><span class="av" style="background:#c99a3c">慢</span><b>慢放党</b><span class="lv">Lv.6</span></div><p>复盘解说标注改票节点这个设计很实用，自己看直播根本注意不到最后一次改票。</p></div>
+        <div class="cmt"><div class="cmt-h"><span class="av" style="background:#3b6ea5">小</span><b>小镇法官</b><span class="lv">Lv.8</span></div><p>规则问答里平票处理那条回答得准确，线下局经常有人搞错警长投票和放逐投票的平票规则。</p></div>
+        <div class="cmt"><div class="cmt-h"><span class="av" style="background:#5b8c5a">一</span><b>一只猎犬</b><span class="lv">Lv.2</span></div><p>刚开始看，觉得术语太多了，看两集教学才跟上。希望能有个术语速查表放在显眼位置。</p></div>
+        <div class="cmt"><div class="cmt-h"><span class="av" style="background:#8f0b20">赛</span><b>赛季观察</b><span class="lv">Lv.9</span></div><p>霜城杯八强战力榜更新挺及时，不过高校队的样本还是少，排名波动有点大。</p></div>
+        <div class="cmt"><div class="cmt-h"><span class="av" style="background:#6b5b95">听</span><b>听风者</b><span class="lv">Lv.5</span></div><p>玩家档案里跨板子适应度这一项很有用，终于能区分只会打预女猎白的选手了。</p></div>
+        <div class="cmt"><div class="cmt-h"><span class="av" style="background:#c8102e">周</span><b>周三守直播</b><span class="lv">Lv.6</span></div><p>直播时间固定在周三周六挺好，就是回放整理得再快点就更好了，有时候要等到第二天晚上。</p></div>
+        <div class="cmt"><div class="cmt-h"><span class="av" style="background:#2a3242">不</span><b>不发言的村民</b><span class="lv">Lv.4</span></div><p>看综艺图个乐，规则解析那部分对我有点硬，但偶尔点进去也能学到点东西。</p></div>
+      </div>
+    </section>
+
+    <section class="block" id="news">
+      <div class="block-head">
+        <h2>相关资讯<small>NEWS</small></h2>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/news-shuangcheng-saizhi/600/400" width="600" height="400" loading="lazy" alt="霜城杯赛制调整公告配图">
+          <div>
+            <h3><a href="#updates">霜城杯下季赛制调整：双败淘汰保留，决赛加设加时局</a></h3>
+            <p>组委会公布新赛季框架，四强改为循环赛，决赛若出现平票进入加时局，报名通道下周开启。</p>
+            <time datetime="2026-11-26">2026-11-26</time>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/news-wugang-8ji/600/400" width="600" height="400" loading="lazy" alt="雾港十二夜第8集上线剧照">
+          <div>
+            <h3><a href="#picks">《雾港十二夜》第 8 集上线，白狼王桥段成固定看点</a></h3>
+            <p>本期采用双狼王板子，导演组首次公开投票记录表，观众可对照复盘每位选手的改票节点。</p>
+            <time datetime="2026-11-24">2026-11-24</time>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/news-shouyeren-tujie/600/400" width="600" height="400" loading="lazy" alt="守夜人板子夜间顺序图解">
+          <div>
+            <h3><a href="#article">守夜人板子夜间顺序图更新，补守卫与女巫判定说明</a></h3>
+            <p>新增救守冲突的三种情形对照，解决了「先守后救」与「先救后守」判定不一致的常见争议。</p>
+            <time datetime="2026-11-22">2026-11-22</time>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/news-hean-fayan/600/400" width="600" height="400" loading="lazy" alt="选手河岸直播讲解首夜验人">
+          <div>
+            <h3><a href="#rank">选手河岸直播讲首夜验人，近 30 场数据同步公开</a></h3>
+            <p>他用自己在预女猎白里的选择记录，说明为什么第一晚验人不该只看「谁像狼」。</p>
+            <time datetime="2026-11-19">2026-11-19</time>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/news-qingshixiang-7nian/600/400" width="600" height="400" loading="lazy" alt="青石巷桌游吧纪录片场景">
+          <div>
+            <h3><a href="#picks">《青石巷》完结，线下桌游吧七年纪录收官</a></h3>
+            <p>最后一集聚焦周末新手场的设计，展示了从报名到分组带教的完整流程。</p>
+            <time datetime="2026-11-16">2026-11-16</time>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/news-xinren-diyike09/600/400" width="600" height="400" loading="lazy" alt="新人第一课第九节教学画面">
+          <div>
+            <h3><a href="#guide">《新人第一课》第 9 节更新：被抗推时怎么自证</a></h3>
+            <p>三局演示分别覆盖硬顶、给信息和认推三种处理方式，附发言逐句拆解。</p>
+            <time datetime="2026-11-13">2026-11-13</time>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="block" id="rank">
+      <div class="block-head">
+        <h2>热门榜单<small>RANKING</small></h2>
+      </div>
+      <div class="rank-board">
+        <div class="rank-col">
+          <div class="panel-h">本周节目热播榜</div>
+          <ol>
+            <li><b>雾港十二夜 第二季</b><span>9.1</span></li>
+            <li><b>深夜板子局 第 112 期</b><span>8.6</span></li>
+            <li><b>霜城杯八强赛 第 3 场</b><span>8.8</span></li>
+            <li><b>长夜书 · 六人本实录</b><span>8.4</span></li>
+            <li><b>新人第一课 第 9 节</b><span>9.2</span></li>
+            <li><b>白狼王自爆的三种时机</b><span>8.9</span></li>
+          </ol>
+        </div>
+        <div class="rank-col">
+          <div class="panel-h">玩家档案关注榜</div>
+          <ol>
+            <li><b>河岸</b><span>预言家 · 首夜验人</span></li>
+            <li><b>鹿鸣</b><span>守卫局 · 救守对齐</span></li>
+            <li><b>阿庚</b><span>白狼王 · 自爆时机</span></li>
+            <li><b>夜航船</b><span>倒钩 · 改票节奏</span></li>
+            <li><b>听风者</b><span>猎人 · 开枪判断</span></li>
+            <li><b>小镇法官</b><span>规则 · 平票处理</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="voices">
+      <div class="block-head">
+        <h2>创作者证言<small>VOICES</small></h2>
+      </div>
+      <div class="voices">
+        <div class="voice">
+          <p>「我们做复盘解说，最怕观众看完只记得谁赢了。所以每条片子都会标出三个关键节点，让人能回看自己漏掉的判断。」</p>
+          <div class="who"><b>夜航船</b><span>· 复盘解说主笔</span></div>
+        </div>
+        <div class="voice">
+          <p>「板子图解不是画给老手看的。我们坚持把救守冲突写清楚，是因为新人九成的误判都出在这一步。」</p>
+          <div class="who"><b>小镇法官</b><span>· 规则内容编辑</span></div>
+        </div>
+        <div class="voice">
+          <p>「选手档案里我坚持保留失败局。只看赢的局，学不到被抗推时该怎么说话。」</p>
+          <div class="who"><b>鹿鸣</b><span>· 玩家档案整理</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="rel">
+      <div class="block-head">
+        <h2>相关推荐<small>RELATED</small></h2>
+      </div>
+      <div class="rel">
+        <a href="#article">守卫局救守冲突<small>规则</small></a>
+        <a href="#picks">白狼王自爆时机<small>进阶</small></a>
+        <a href="#rank">首夜验人优先级<small>档案</small></a>
+        <a href="#guide">被抗推时怎么自证<small>教学</small></a>
+        <a href="#cats">六人本线索链推理<small>剧本杀</small></a>
+        <a href="#news">双败淘汰赛制说明<small>赛事</small></a>
+        <a href="#faq">平票与加时判定<small>规则</small></a>
+        <a href="#picks">线下桌游吧新手场<small>纪录</small></a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 右辅助栏 -->
+  <aside class="right" aria-label="更新流与热榜">
+    <div class="panel" style="margin-bottom:20px">
+      <div class="panel-h">实时更新流</div>
+      <ul class="rail-list">
+        <li><span class="rk">1</span><a href="#picks">雾港十二夜 第 8 集</a><span class="meta">2 小时前 · 新增复盘</span></li>
+        <li><span class="rk">2</span><a href="#rank">河岸 首夜验人档案</a><span class="meta">5 小时前 · 数据更新</span></li>
+        <li><span class="rk">3</span><a href="#article">守夜人板子图解</a><span class="meta">昨天 · 判定说明补充</span></li>
+        <li><span class="rk">4</span><a href="#updates">深夜板子局 112 期</a><span class="meta">周三 21:00 · 直播</span></li>
+        <li><span class="rk">5</span><a href="#news">霜城杯赛制调整</a><span class="meta">3 天前 · 公告</span></li>
+        <li><span class="rk">6</span><a href="#guide">新人第一课 第 9 节</a><span class="meta">5 天前 · 教学</span></li>
+      </ul>
+      <p class="rail-note">更新流按内容上线时间排序，直播场次显示开播时间。</p>
+    </div>
+    <div class="panel">
+      <div class="panel-h">本周关键词</div>
+      <ul class="rail-list">
+        <li><a href="#article">救守冲突</a><span class="meta">规则类 · 高检索</span></li>
+        <li><a href="#picks">白狼王自爆</a><span class="meta">进阶类 · 高检索</span></li>
+        <li><a href="#rank">首夜验人</a><span class="meta">技巧类 · 上升</span></li>
+        <li><a href="#news">双败淘汰</a><span class="meta">赛事类 · 上升</span></li>
+        <li><a href="#cats">六人本</a><span class="meta">剧本杀 · 稳定</span></li>
+      </ul>
+      <p class="rail-note">关键词来自站内搜索与评论提及，每周一更新。</p>
+    </div>
+  </aside>
+
+</div>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="brand">
+          <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-label="国内精品精品狼 标志">
+            <rect width="48" height="48" rx="11" fill="#c8102e"/>
+            <path d="M11 15l7 3 6-4 6 4 7-3-2.4 9.6c0 7-5.2 12.4-10.6 12.4S10.4 31.6 10.4 24.6L11 15z" fill="#fff" opacity=".95"/>
+            <circle cx="19" cy="24" r="2" fill="#c8102e"/>
+            <circle cx="29" cy="24" r="2" fill="#c8102e"/>
+            <path d="M21 30h6l-3 3z" fill="#c8102e"/>
+          </svg>
+          <span class="brand-text">
+            <span class="bt-main">国内精品精品狼</span>
+            <span class="bt-sub">WEREWOLF · 推理综艺视频品牌</span>
+          </span>
+        </div>
+        <p>专注狼人杀综艺、推理竞技赛事与玩家档案的视频品牌。把赛事回放、板子规则和选手发言整理成可长期查阅的内容体系。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#picks">狼人杀综艺</a></li>
+          <li><a href="#updates">赛事直播回放</a></li>
+          <li><a href="#article">板子规则解析</a></li>
+          <li><a href="#cats">剧本杀节目</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>学习与档案</h4>
+        <ul>
+          <li><a href="#guide">新人第一课</a></li>
+          <li><a href="#rank">玩家档案</a></li>
+          <li><a href="#faq">规则问答</a></li>
+          <li><a href="#news">复盘解说</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#comments">玩家评论</a></li>
+          <li><a href="#voices">创作者证言</a></li>
+          <li><a href="#rel">延伸专题</a></li>
+          <li><a href="#rank">热门榜单</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span><b>数据说明：</b>页面中的节目评分、更新进度、播放关注数为站内示例统计，随内容上线滚动更新；赛制信息以组委会公告为准。</span>
+      <span>© 2026 国内精品精品狼 · 内容版权归各节目制作方与选手所有，站内回放仅用于观看与讨论。</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var mt=document.getElementById('mtoggle'),nav=document.getElementById('mainnav');
+  if(mt&&nav){
+    mt.addEventListener('click',function(){
+      var open=nav.classList.toggle('open');
+      mt.setAttribute('aria-expanded',open?'true':'false');
+      mt.textContent=open?'收起':'菜单';
+    });
+    nav.addEventListener('click',function(e){
+      if(e.target.tagName==='A'&&window.innerWidth<=1024){
+        nav.classList.remove('open');mt.setAttribute('aria-expanded','false');mt.textContent='菜单';
+      }
+    });
+  }
+  var q=document.getElementById('q'),btn=document.getElementById('qbtn'),
+      grid=document.getElementById('cardgrid'),empty=document.getElementById('empty'),
+      cards=grid?Array.prototype.slice.call(grid.querySelectorAll('.card')):[];
+  function run(){
+    var kw=(q.value||'').trim().toLowerCase(),hit=0;
+    cards.forEach(function(c){
+      var txt=(c.getAttribute('data-k')+' '+c.textContent).toLowerCase();
+      var ok=!kw||txt.indexOf(kw)>-1;
+      c.style.display=ok?'':'none';
+      c.classList.toggle('hit',!!kw&&ok);
+      if(ok)hit++;
+    });
+    empty.classList.toggle('show',cards.length>0&&hit===0);
+    if(kw){document.getElementById('picks').scrollIntoView({behavior:'smooth',block:'start'});}
+  }
+  if(btn&&q){btn.addEventListener('click',run);q.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();run();}});}
+})();
+</script>
+</body>
+  </html>
